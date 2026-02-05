@@ -1,0 +1,23 @@
+# Framework UI
+kivy==2.3.0
+kivymd==1.1.1
+
+# HTTP Requests
+requests==2.31.0
+urllib3==2.1.0
+certifi==2023.11.17
+
+# WebSocket
+websocket-client==1.7.0
+
+# Notifications et services système
+plyer==2.1.0
+
+# JSON
+# (inclus dans Python standard library)
+
+# Utilitaires
+python-dateutil==2.8.2
+
+# Pour le développement (optionnel)
+# Pillow==10.1.0  # Pour les images (déjà inclus dans Kivy)
